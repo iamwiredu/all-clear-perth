@@ -7,6 +7,12 @@ First sample of a static site (HTML, CSS and JavaScript, no build step) for Fran
 - Service area: Perth region, Western Australia, within about 200 km of Perth city
 - Planned domain: general-rubbish-removal-services.com.au (not live, not connected)
 
+## Design concepts
+
+This folder is **Green 1** (van signwriting look). Three more complete concepts sit next to it:
+`general-rubbish-removal-green-2` (calm and editorial), `general-rubbish-removal-orange-1` (utility and dispatch)
+and `general-rubbish-removal-orange-2` (friendly and bold). Brand names for each are to come.
+
 ## How to open
 
 Double-click `index.html`, or open it in any browser. No server or install needed.
