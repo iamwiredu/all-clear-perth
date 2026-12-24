@@ -30,20 +30,6 @@ If you change the header or footer, change it in every page (they are plain copi
 
 Design notes: the look is based on the real van and crew (bold signwriting-style headings, the orange band, hi-vis stripes) rather than generic template effects. Motion: the hero headline, text and buttons arrive in a quick staggered sequence and the hero photo wipes in; the hi-vis stripes creep sideways; headings rise out of a mask, photos wipe across, and lists, service rows and ticks arrive one after another as you scroll; the orange bars in "How it works" draw across; "200 km" counts up; the big phone number rolls up digit group by group; the phone icon gives a short ring; service rows fill with a sweep on hover and call buttons get a quick shine. Pages change with a smooth transition in browsers that support it. Without JavaScript nothing is hidden, and all motion switches off for visitors who turn on reduced motion.
 
-## Colour versions (green or orange)
-
-There are two colour versions of the same site:
-
-- **Green** (default): dark green from the business card.
-- **Orange**: the van look. White header with the wordmark in navy and red, orange banners with dark text, a navy call band, dark green footer. Styles are in `css/theme-orange.css`.
-
-To compare them, open `compare.html` (both side by side, with a page picker and a phone-width option),
-or use the Green / Orange buttons in the top banner of any page (the choice is remembered between pages).
-
-Once one is chosen: remove the switcher from the draft banner and the small theme script in each page's `<head>`.
-If orange is chosen, add `class="theme-orange"` to each page's `<html>` tag (or merge `theme-orange.css` into `styles.css`).
-If green is chosen, delete `css/theme-orange.css` and its `<link>` tags.
-
 ## Placeholders
 
 Anything still to be confirmed is shown in a yellow dashed box (CSS class `ph` or `ph-block`) and photo spots

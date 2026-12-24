@@ -1,14 +1,6 @@
 // General Rubbish Removal Services: sample site scripts
 document.documentElement.classList.add('js');
 
-// Review only: mark which colour version is showing in the draft banner switcher
-(function () {
-  var current = document.documentElement.classList.contains('theme-orange') ? 'orange' : 'green';
-  document.querySelectorAll('.theme-switch a').forEach(function (a) {
-    if (a.getAttribute('data-theme') === current) a.setAttribute('aria-current', 'true');
-  });
-})();
-
 // Header shadow once the page scrolls
 (function () {
   var header = document.querySelector('.site-header');

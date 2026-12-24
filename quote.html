@@ -12,27 +12,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
   <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/theme-orange.css">
-  <script>
-    // Review only: pick the colour version (?theme=orange or ?theme=green). Remembered between pages.
-    (function () {
-      var t = null, top = window.top === window;
-      try {
-        var q = new URLSearchParams(location.search).get('theme');
-        if (q === 'orange' || q === 'green') {
-          t = q;
-          if (top) localStorage.setItem('grr-theme', q); else window.name = 'grr-theme-' + q;
-        } else if (top) { t = localStorage.getItem('grr-theme'); }
-        else if (/^grr-theme-/.test(window.name)) { t = window.name.slice(10); }
-      } catch (e) {}
-      if (t === 'orange') document.documentElement.classList.add('theme-orange');
-    })();
-  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="draft-banner">Sample site for review. Highlighted items are placeholders. Photos are stock images for now.
-    <span class="theme-switch" aria-label="Colour version"><a href="?theme=green" data-theme="green">Green</a><a href="?theme=orange" data-theme="orange">Orange</a></span></div>
+  <div class="draft-banner">Sample site for review. Highlighted items are placeholders. Photos are stock images for now.</div>
 
   <header class="site-header">
     <div class="container header-inner">
