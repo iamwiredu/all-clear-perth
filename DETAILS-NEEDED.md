@@ -21,7 +21,7 @@
 - [ ] OK to use Frank's name on the site?
 
 ## Photos and branding
-- [ ] Real photos: the van, the crew, before and after shots of jobs
+- [ ] Real photos: the van, the crew, before and after shots of jobs. The site uses stock photos for now (see `CREDITS.md`); real ones will look more trustworthy
 - [ ] The logo as a file (the site uses a stand-in flower for now)
 - [ ] Clear photo or scan of the business card to match colours exactly
 
