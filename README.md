@@ -4,6 +4,7 @@ First sample of a static site (HTML, CSS and JavaScript, no build step) for Fran
 
 - Tagline: "Your clean space, our priority"
 - Phone: 0420 493 946 (Frank)
+- Service area: Perth region, Western Australia, within about 200 km of Perth city
 - Planned domain: general-rubbish-removal-services.com.au (not live, not connected)
 
 ## How to open

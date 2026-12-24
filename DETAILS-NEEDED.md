@@ -3,7 +3,7 @@
 ## Business details
 - [ ] ABN
 - [ ] Email address for the site and for quote requests
-- [ ] Service areas (suburbs, city or region)
+- [x] Service area: Perth region, Western Australia, within about 200 km of Perth city (from Kwaku). Now on the site
 - [ ] Opening hours, and whether weekend or after-hours jobs are available
 - [ ] Insurance (e.g. public liability) and any licences, if he wants them shown
 - [ ] Is "Call or text" OK, or calls only?
