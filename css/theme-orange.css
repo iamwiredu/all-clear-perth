@@ -1,0 +1,71 @@
+/* Orange version (the van look): white base, orange hero band, navy and dark green type.
+   Only active when <html> has the class "theme-orange" (see the switcher in the draft banner).
+   Text on orange is always dark: white on this orange fails contrast. */
+
+html.theme-orange {
+  --van-red: #c8211f;
+  --orange-tint: #fff0d2;
+}
+
+/* Header: white, like the side of the van */
+.theme-orange .site-header { background: var(--white); color: var(--text); border-bottom: 1px solid var(--line); }
+.theme-orange .site-header.scrolled { box-shadow: 0 6px 20px rgba(4, 26, 18, 0.12); }
+.theme-orange .site-header .wordmark { color: var(--navy); }
+.theme-orange .site-header .wordmark span { color: var(--van-red); }
+.theme-orange .nav-toggle { border-color: #c9cfd8; color: var(--navy); }
+.theme-orange .site-nav { background: var(--white); border-top-color: var(--line); }
+.theme-orange .site-nav a { color: var(--navy); border-bottom-color: var(--line); }
+.theme-orange .site-nav a[aria-current="page"] { color: var(--van-red); }
+@media (min-width: 960px) {
+  .theme-orange .site-nav { background: none; }
+  .theme-orange .site-nav a { color: #3c4a5e; }
+  .theme-orange .site-nav a:hover, .theme-orange .site-nav a[aria-current="page"] { color: var(--navy); }
+}
+
+/* Hero and page banners: the orange band */
+.theme-orange .hero,
+.theme-orange .page-hero { background: var(--orange); color: var(--green-ink); }
+.theme-orange .hero h1,
+.theme-orange .page-hero h1 { color: var(--green-ink); }
+.theme-orange .hero h1 em { color: var(--navy); }
+.theme-orange .hero .label,
+.theme-orange .page-hero .label { color: var(--green-ink); opacity: 0.75; }
+.theme-orange .hero .lead,
+.theme-orange .page-hero p { color: #2b2410; }
+.theme-orange .hero-strap { color: #3d3214; border-top-color: rgba(4, 26, 18, 0.2); }
+.theme-orange .hero .btn-call,
+.theme-orange .page-hero .btn-call { background: var(--green-ink); color: var(--white); }
+.theme-orange .hero .btn-call:hover { background: var(--green); }
+.theme-orange .hero .btn-call::after { background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.25), transparent); }
+.theme-orange .hero .btn-line { color: var(--green-ink); border-color: var(--green-ink); }
+.theme-orange .hero .btn-line:hover { background: var(--green-ink); color: var(--white); }
+.theme-orange .hero-photo { background: #e39500; }
+.theme-orange .hero :focus-visible,
+.theme-orange .page-hero :focus-visible { outline-color: var(--navy); }
+
+/* Service rows: warm orange sweep on hover */
+.theme-orange .service-index a::before { background: var(--orange-tint); }
+.theme-orange .service-index a:hover h3 { color: var(--navy); }
+.theme-orange .label { color: #b36b00; }
+.theme-orange .dark .label { color: var(--leaf); }
+.theme-orange .hero .label,
+.theme-orange .page-hero .label { color: var(--green-ink); opacity: 0.75; }
+
+/* Light paper sections lean warm */
+.theme-orange .section-paper { background: #faf6ee; }
+
+/* Call band: navy, like the van lettering, so it doesn't repeat the orange hero */
+.theme-orange .call-band { background: var(--navy); color: var(--white); }
+.theme-orange .call-band h2 { color: var(--white); }
+.theme-orange .call-band p { color: #c9d2e3; }
+.theme-orange .call-band .big-phone { color: var(--orange); }
+
+/* Mobile call bar: white, with the orange call button */
+.theme-orange .mobile-bar { background: var(--white); border-top: 1px solid var(--line); box-shadow: 0 -6px 18px rgba(4, 26, 18, 0.1); }
+.theme-orange .mobile-bar .btn-line { color: var(--navy); border-color: var(--navy); }
+.theme-orange .mobile-bar .btn-line:hover { background: var(--navy); color: var(--white); }
+
+/* Draft banner colour switcher (review only) */
+.theme-switch { display: inline-flex; gap: 0.35rem; margin-left: 0.6rem; }
+.theme-switch a { color: #dbe2f0; padding: 0 0.4rem; border-radius: 3px; text-decoration: none; border: 1px solid rgba(255, 255, 255, 0.3); }
+.theme-switch a[aria-current="true"] { background: var(--orange); color: var(--green-ink); border-color: var(--orange); font-weight: 700; }

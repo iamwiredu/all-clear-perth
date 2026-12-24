@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Compare colour versions | General Rubbish Removal Services</title>
+  <style>
+    body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #1b1f1c; color: #fff; }
+    header { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; padding: 0.75rem 1rem; }
+    header h1 { font-size: 1rem; margin: 0; }
+    header label { font-size: 0.9rem; }
+    select, button { font: inherit; padding: 0.3rem 0.5rem; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: 0 1rem 1rem; }
+    .grid.phone { grid-template-columns: repeat(2, 390px); justify-content: center; }
+    figure { margin: 0; }
+    figcaption { font-weight: 700; padding: 0.4rem 0; }
+    iframe { width: 100%; height: calc(100vh - 110px); border: 0; background: #fff; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Green version vs orange version</h1>
+    <label>Page
+      <select id="page">
+        <option value="index.html">Home</option>
+        <option value="services.html">Services</option>
+        <option value="quote.html">Get a Quote</option>
+        <option value="about.html">About and Contact</option>
+      </select>
+    </label>
+    <label><input type="checkbox" id="phone"> Phone width</label>
+  </header>
+  <div class="grid" id="grid">
+    <figure><figcaption>Green (current)</figcaption><iframe id="green" title="Green version"></iframe></figure>
+    <figure><figcaption>Orange (van look)</figcaption><iframe id="orange" title="Orange version"></iframe></figure>
+  </div>
+  <script>
+    var page = document.getElementById('page');
+    var phone = document.getElementById('phone');
+    function load() {
+      document.getElementById('green').src = page.value + '?theme=green';
+      document.getElementById('orange').src = page.value + '?theme=orange';
+    }
+    page.addEventListener('change', load);
+    phone.addEventListener('change', function () { document.getElementById('grid').classList.toggle('phone', phone.checked); });
+    load();
+  </script>
+</body>
+</html>
