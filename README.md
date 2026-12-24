@@ -1,4 +1,4 @@
-# General Rubbish Removal Services: sample website
+# All Clear Perth (Green 1 concept): sample website
 
 First sample of a static site (HTML, CSS and JavaScript, no build step) for Frank's business.
 
@@ -11,7 +11,7 @@ First sample of a static site (HTML, CSS and JavaScript, no build step) for Fran
 
 This folder is **Green 1** (van signwriting look). Three more complete concepts sit next to it:
 `general-rubbish-removal-green-2` (calm and editorial), `general-rubbish-removal-orange-1` (utility and dispatch)
-and `general-rubbish-removal-orange-2` (friendly and bold). Brand names for each are to come.
+and `general-rubbish-removal-orange-2` (friendly and bold). Proposed names: Green 1 All Clear Perth, Green 2 Greenleaf Property Care, Orange 1 Sorted Property Services, Orange 2 Tidy Mates (not yet checked or registered).
 
 ## How to open
 

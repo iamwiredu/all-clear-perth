@@ -1,5 +1,7 @@
 # Details still needed from Frank
 
+Brand name for this concept: All Clear Perth (proposed; check the ASIC business names register and the .com.au domain before using it).
+
 ## Business details
 - [ ] ABN
 - [ ] Email address for the site and for quote requests
