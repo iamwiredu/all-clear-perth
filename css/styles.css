@@ -522,3 +522,7 @@ h1 { font-size: clamp(3.2rem, 14vw, 7rem); }
   .curtains .curtain::after { display: none; }
   .curtains .curtain > img { transform: none; }
 }
+
+/* Hero photo caption (stock photo note) */
+.hero-photo { position: relative; margin-block: 0; }
+.hero-photo figcaption { position: absolute; left: 0; bottom: 0; z-index: 3; background: rgba(4, 26, 18, 0.85); color: #fff; font-size: 0.72rem; padding: 0.35rem 0.7rem; }

@@ -14,6 +14,7 @@ The site also shows these credits at `credits.html`, linked from every page foot
 | `garden-maintenance.jpg` | Trimmed hedge | [WordPress Photo Directory](https://wordpress.org/photos/photo/2946b0af28/) | See source page | CC0 public domain | Resized to 1920px wide |
 | `cleaning-home.jpg` | Mopping a timber floor | [StockSnap](https://stocksnap.io/photo/mop-sweeping-J4C1WJDMMU) | See source page | CC0 public domain | None |
 | `cleaning-office.jpg` | Cleaner mopping a tiled walkway | [WordPress Photo Directory](https://wordpress.org/photos/photo/31367864bb/) | Nilo Velez | CC0 public domain | Resized to 1920px wide |
+| `van-hiace.jpg` | White Toyota HiAce van (home page photo) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2025_Toyota_HiAce_front_(with_barn_doors).jpg) | LuvsMG481 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (credit required) | Resized to 1920px wide |
 
 Licences were taken from the Wikimedia Commons file pages, from Openverse (openverse.org), which lists the StockSnap and rawpixel photos as CC0, and from the WordPress Photo Directory, where every photo is CC0.
 Before going live, open each source link once to confirm the licence is unchanged.
