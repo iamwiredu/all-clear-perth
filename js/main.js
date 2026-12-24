@@ -1,0 +1,62 @@
+// General Rubbish Removal Services: sample site scripts
+
+// Mobile menu toggle
+(function () {
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('site-nav');
+  if (!toggle || !nav) return;
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? 'Close' : 'Menu';
+  });
+})();
+
+// Footer year
+(function () {
+  var el = document.getElementById('year');
+  if (el) el.textContent = new Date().getFullYear();
+})();
+
+// Pre-select job type when arriving from a service link, e.g. quote.html?job=greenwaste
+(function () {
+  var select = document.getElementById('job-type');
+  if (!select) return;
+  var job = new URLSearchParams(window.location.search).get('job');
+  if (job) {
+    for (var i = 0; i < select.options.length; i++) {
+      if (select.options[i].value === job) { select.selectedIndex = i; break; }
+    }
+  }
+})();
+
+// Photo preview on the quote form
+(function () {
+  var input = document.getElementById('photos');
+  var preview = document.getElementById('photo-preview');
+  if (!input || !preview) return;
+  input.addEventListener('change', function () {
+    preview.innerHTML = '';
+    Array.prototype.slice.call(input.files, 0, 6).forEach(function (file) {
+      if (!file.type.match(/^image\//)) return;
+      var img = document.createElement('img');
+      img.alt = 'Selected photo: ' + file.name;
+      img.src = URL.createObjectURL(file);
+      preview.appendChild(img);
+    });
+  });
+})();
+
+// Quote form: PLACEHOLDER. Not connected to email or any service yet.
+// Nothing is sent. When a form service or email is chosen, replace this handler.
+(function () {
+  var form = document.getElementById('quote-form');
+  var msg = document.getElementById('form-message');
+  if (!form || !msg) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    msg.classList.add('show');
+    msg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+})();

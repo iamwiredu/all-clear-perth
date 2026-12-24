@@ -1,0 +1,35 @@
+# General Rubbish Removal Services: sample website
+
+First sample of a static site (HTML, CSS and JavaScript, no build step) for Frank's business.
+
+- Tagline: "Your clean space, our priority"
+- Phone: 0420 493 946 (Frank)
+- Planned domain: general-rubbish-removal-services.com.au (not live, not connected)
+
+## How to open
+
+Double-click `index.html`, or open it in any browser. No server or install needed.
+To check the mobile layout, open the browser dev tools and switch to a phone view.
+
+## Pages
+
+| File | Page |
+|------|------|
+| `index.html` | Home: tagline, services, Call and Get a Quote buttons, sticky call bar on mobile |
+| `services.html` | Services in more detail |
+| `quote.html` | Quote form (placeholder, not connected, nothing is sent) |
+| `about.html` | About and Contact |
+
+Shared files: `css/styles.css`, `js/main.js`, `images/logo.svg` (a stand-in for the flower logo).
+
+## Placeholders
+
+Anything still to be confirmed is shown in a yellow dashed box (CSS class `ph` or `ph-block`) and photo spots
+are striped grey boxes (`photo-ph`). Search the HTML for `ph` to find them all.
+See `DETAILS-NEEDED.md` for the list of what to ask Frank.
+
+## Not done yet (on purpose)
+
+- The quote form does not send anything. It needs a form service or email set up.
+- No hosting, domain or deployment.
+- The site has `noindex` set so search engines skip it while it is a draft. Remove that line from each page before going live.

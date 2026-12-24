@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Get a Quote | General Rubbish Removal Services</title>
+  <meta name="description" content="Ask for a quote for rubbish removal, green waste, construction waste, garden maintenance or cleaning.">
+  <meta name="theme-color" content="#0d3b2a">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="draft-banner">Sample site for review. Highlighted items are placeholders still to be confirmed.</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="38" height="38">
+        <span class="brand-name"><strong>General Rubbish Removal</strong><span>Services</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="quote.html" aria-current="page">Get a Quote</a></li>
+          <li><a href="about.html">About and Contact</a></li>
+          <li><a class="btn btn-call nav-call" href="tel:+61420493946">Call 0420 493 946</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Get a quote</h1>
+        <p>Tell us about the job and add a few photos if you can. The quickest way is to call Frank on 0420 493 946.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="ph-block" style="margin-bottom:2rem">
+          <strong>Placeholder form.</strong> This form is not connected yet, so nothing will be sent. Please call Frank on <a href="tel:+61420493946">0420 493 946</a> for now.
+        </div>
+
+        <form class="form" id="quote-form" novalidate>
+          <div class="field">
+            <label for="name">Your name <span class="required" aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number <span class="required" aria-hidden="true">*</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="04xx xxx xxx" required>
+          </div>
+
+          <div class="field">
+            <label for="suburb">Suburb <span class="required" aria-hidden="true">*</span></label>
+            <input id="suburb" name="suburb" type="text" autocomplete="address-level2" required>
+          </div>
+
+          <div class="field">
+            <label for="job-type">Type of job <span class="required" aria-hidden="true">*</span></label>
+            <select id="job-type" name="job_type" required>
+              <option value="">Please choose</option>
+              <option value="rubbish">Rubbish or junk removal</option>
+              <option value="greenwaste">Green waste removal</option>
+              <option value="construction">Construction waste removal</option>
+              <option value="garden">Garden maintenance</option>
+              <option value="cleaning">Residential or office cleaning</option>
+              <option value="other">Something else (e.g. skip bins)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="details">About the job
+              <span class="hint">What needs to go, roughly how much, and any access notes (stairs, parking, etc.)</span>
+            </label>
+            <textarea id="details" name="details"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="photos">Photos
+              <span class="hint">Optional. Photos help us give you a more accurate quote.</span>
+            </label>
+            <input id="photos" name="photos" type="file" accept="image/*" multiple>
+            <div class="photo-preview" id="photo-preview"></div>
+          </div>
+
+          <div>
+            <button class="btn btn-quote" type="submit">Send quote request</button>
+          </div>
+
+          <div class="form-message" id="form-message" role="status">
+            Thanks. This is a sample form and is not connected yet, so your details have <strong>not</strong> been sent.
+            Please call Frank on <a href="tel:+61420493946">0420 493 946</a>.
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>General Rubbish Removal Services</h3>
+          <p>Your clean space, our priority.</p>
+          <p>ABN: <span class="ph">to be confirmed</span></p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li>Frank: <a href="tel:+61420493946">0420 493 946</a></li>
+            <li>Email: <span class="ph">to be confirmed</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="quote.html">Get a Quote</a></li>
+            <li><a href="about.html">About and Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; <span id="year">2026</span> General Rubbish Removal Services</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="btn btn-call" href="tel:+61420493946">Call Frank</a>
+    <a class="btn btn-quote" href="#quote-form">Fill in form</a>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
