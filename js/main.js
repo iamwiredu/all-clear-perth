@@ -85,20 +85,27 @@ document.documentElement.classList.add('js');
   });
 })();
 
-// Quote form: PLACEHOLDER. Not connected to email or any service yet.
-// Nothing is sent. When a form service or email is chosen, replace this handler.
+// Quote form: opens a text message to Frank with the details filled in.
 (function () {
   var form = document.getElementById('quote-form');
   var msg = document.getElementById('form-message');
   if (!form || !msg) return;
+  function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (!form.checkValidity()) {
-      form.reportValidity();
-      return;
-    }
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    var job = document.getElementById('job-type');
+    var lines = [
+      'Quote request',
+      'Name: ' + val('name'),
+      'Phone: ' + val('phone'),
+      'Suburb: ' + val('suburb'),
+      'Job: ' + (job ? job.options[job.selectedIndex].text : '')
+    ];
+    if (val('details')) lines.push('Details: ' + val('details'));
     msg.classList.add('show');
     msg.focus();
+    window.location.href = 'sms:+61420493946?&body=' + encodeURIComponent(lines.join('\n'));
   });
 })();
 
