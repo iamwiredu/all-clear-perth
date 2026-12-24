@@ -1,9 +1,35 @@
 // General Rubbish Removal Services: sample site scripts
 document.documentElement.classList.add('js');
 
-// Fade sections in as they scroll into view
+// Header shadow once the page scrolls
 (function () {
-  var items = document.querySelectorAll('.reveal');
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 8); };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+})();
+
+// Mobile menu: toggle, close on Escape or when a link is chosen
+(function () {
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('site-nav');
+  if (!toggle || !nav) return;
+  var setOpen = function (open) {
+    nav.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  toggle.addEventListener('click', function () { setOpen(!nav.classList.contains('open')); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('open')) { setOpen(false); toggle.focus(); }
+  });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+})();
+
+// Photos ease in once as they come into view. Text is never hidden.
+(function () {
+  var items = document.querySelectorAll('.lift');
   if (!('IntersectionObserver' in window)) {
     items.forEach(function (el) { el.classList.add('in'); });
     return;
@@ -12,20 +38,8 @@ document.documentElement.classList.add('js');
     entries.forEach(function (entry) {
       if (entry.isIntersecting) { entry.target.classList.add('in'); io.unobserve(entry.target); }
     });
-  }, { rootMargin: '0px 0px -8% 0px' });
+  }, { rootMargin: '0px 0px -10% 0px' });
   items.forEach(function (el) { io.observe(el); });
-})();
-
-// Mobile menu toggle
-(function () {
-  var toggle = document.querySelector('.nav-toggle');
-  var nav = document.getElementById('site-nav');
-  if (!toggle || !nav) return;
-  toggle.addEventListener('click', function () {
-    var open = nav.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    toggle.textContent = open ? 'Close' : 'Menu';
-  });
 })();
 
 // Footer year
@@ -39,10 +53,9 @@ document.documentElement.classList.add('js');
   var select = document.getElementById('job-type');
   if (!select) return;
   var job = new URLSearchParams(window.location.search).get('job');
-  if (job) {
-    for (var i = 0; i < select.options.length; i++) {
-      if (select.options[i].value === job) { select.selectedIndex = i; break; }
-    }
+  if (!job) return;
+  for (var i = 0; i < select.options.length; i++) {
+    if (select.options[i].value === job) { select.selectedIndex = i; break; }
   }
 })();
 
@@ -53,11 +66,12 @@ document.documentElement.classList.add('js');
   if (!input || !preview) return;
   input.addEventListener('change', function () {
     preview.innerHTML = '';
-    Array.prototype.slice.call(input.files, 0, 6).forEach(function (file) {
+    Array.prototype.slice.call(input.files, 0, 6).forEach(function (file, i) {
       if (!file.type.match(/^image\//)) return;
       var img = document.createElement('img');
       img.alt = 'Selected photo: ' + file.name;
       img.src = URL.createObjectURL(file);
+      img.style.animationDelay = (i * 60) + 'ms';
       preview.appendChild(img);
     });
   });
@@ -71,8 +85,11 @@ document.documentElement.classList.add('js');
   if (!form || !msg) return;
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (!form.checkValidity()) { form.reportValidity(); return; }
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
     msg.classList.add('show');
-    msg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    msg.focus();
   });
 })();

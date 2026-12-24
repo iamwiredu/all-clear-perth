@@ -14,7 +14,6 @@ The site also shows these credits at `credits.html`, linked from every page foot
 | `garden-maintenance.jpg` | Trimmed hedge and lawn | [StockSnap](https://stocksnap.io/photo/garden-shrubs-77AD8564CC) | See source page | CC0 public domain | None |
 | `cleaning-home.jpg` | Mopping a timber floor | [StockSnap](https://stocksnap.io/photo/mop-sweeping-J4C1WJDMMU) | See source page | CC0 public domain | None |
 | `cleaning-office.jpg` | Tidy office desk | [StockSnap](https://stocksnap.io/photo/minimal-office-SNJ2HCU9HX) | See source page | CC0 public domain | None |
-| `fern-texture.jpg` | Green fern leaves (background) | [StockSnap](https://stocksnap.io/photo/green-leaves-GY7743ZHG4) | See source page | CC0 public domain | None |
 
 Licences were taken from the Wikimedia Commons file pages and from Openverse (openverse.org), which lists the StockSnap and rawpixel photos as CC0.
 Before going live, open each source link once to confirm the licence is unchanged.
@@ -25,4 +24,4 @@ Before going live, open each source link once to confirm the licence is unchange
   For bigger use, download the full-size originals from the source pages in a browser.
 - Unsplash, Pexels and Pixabay block automated downloads, so none of their photos are used here.
   If you prefer photos from them, download them by hand from the site and add them to this table.
-- `images/logo.svg` is a simple stand-in drawn for this sample, not the real logo.
+- There is no logo yet. The header uses a plain text wordmark styled after the van lettering, and `images/favicon.svg` is a simple "G" tab icon. Replace both when the real logo arrives.

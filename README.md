@@ -22,11 +22,13 @@ To check the mobile layout, open the browser dev tools and switch to a phone vie
 | `about.html` | About and Contact |
 | `credits.html` | Photo credits (linked from every footer) |
 
-Shared files: `css/styles.css`, `js/main.js`, `images/logo.svg` (a stand-in for the flower logo), `images/photos/` (stock photos, see `CREDITS.md`).
+Shared files: `css/styles.css`, `js/main.js`, `images/favicon.svg` (simple tab icon; no logo yet, the header uses a text wordmark), `images/photos/` (stock photos, see `CREDITS.md`).
 
-The heading font (Plus Jakarta Sans) loads from Google Fonts, so it needs an internet connection. Offline, the site falls back to the system font.
+The font (Archivo) loads from Google Fonts, so it needs an internet connection. Offline, the site falls back to the system font.
 
 If you change the header or footer, change it in every page (they are plain copies).
+
+Design notes: the look is based on the real van and crew (bold signwriting-style headings, the orange band, hi-vis stripes) rather than generic template effects. Motion is kept small: menu, button and link feedback, a header shadow on scroll, photos easing in, and smooth page-to-page transitions in browsers that support them. All of it switches off for visitors who turn on reduced motion.
 
 ## Placeholders
 
