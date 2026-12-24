@@ -30,7 +30,7 @@ To check the mobile layout, open the browser dev tools and switch to a phone vie
 
 Shared files: `css/styles.css`, `js/main.js`, `images/favicon.svg` (simple tab icon; no logo yet, the header uses a text wordmark), `images/photos/` (stock photos, see `CREDITS.md`).
 
-The font (Archivo) loads from Google Fonts, so it needs an internet connection. Offline, the site falls back to the system font.
+The fonts (Big Shoulders Display and Atkinson Hyperlegible) load from Google Fonts, so it needs an internet connection. Offline, the site falls back to the system font.
 
 If you change the header or footer, change it in every page (they are plain copies).
 
