@@ -27,10 +27,18 @@ document.documentElement.classList.add('js');
   nav.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
 })();
 
-// Photos ease in once as they come into view. Text is never hidden.
+// Scroll reveals. Children of [data-stagger] get a small delay each, so groups arrive in turn.
+// Text is never hidden without JS, and nothing waits on motion for visitors who reduce it.
 (function () {
-  var items = document.querySelectorAll('.lift');
-  if (!('IntersectionObserver' in window)) {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-stagger]').forEach(function (group) {
+    var step = parseInt(group.getAttribute('data-stagger'), 10) || 90;
+    group.querySelectorAll('[data-reveal]').forEach(function (el, i) {
+      el.style.setProperty('--d', (i * step) + 'ms');
+    });
+  });
+  var items = document.querySelectorAll('[data-reveal], .lift');
+  if (reduce || !('IntersectionObserver' in window)) {
     items.forEach(function (el) { el.classList.add('in'); });
     return;
   }
@@ -38,8 +46,33 @@ document.documentElement.classList.add('js');
     entries.forEach(function (entry) {
       if (entry.isIntersecting) { entry.target.classList.add('in'); io.unobserve(entry.target); }
     });
-  }, { rootMargin: '0px 0px -10% 0px' });
+  }, { rootMargin: '0px 0px -12% 0px' });
   items.forEach(function (el) { io.observe(el); });
+})();
+
+// Count up numbers such as "200" (km) when they scroll into view
+(function () {
+  var nums = document.querySelectorAll('[data-count]');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!nums.length || reduce || !('IntersectionObserver' in window)) return;
+  var run = function (el) {
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    var start = null, dur = 1200;
+    var tick = function (ts) {
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased);
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) { run(entry.target); io.unobserve(entry.target); }
+    });
+  }, { threshold: 0.6 });
+  nums.forEach(function (el) { io.observe(el); });
 })();
 
 // Footer year

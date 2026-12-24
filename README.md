@@ -28,7 +28,7 @@ The font (Archivo) loads from Google Fonts, so it needs an internet connection. 
 
 If you change the header or footer, change it in every page (they are plain copies).
 
-Design notes: the look is based on the real van and crew (bold signwriting-style headings, the orange band, hi-vis stripes) rather than generic template effects. Motion is kept small: menu, button and link feedback, a header shadow on scroll, photos easing in, and smooth page-to-page transitions in browsers that support them. All of it switches off for visitors who turn on reduced motion.
+Design notes: the look is based on the real van and crew (bold signwriting-style headings, the orange band, hi-vis stripes) rather than generic template effects. Motion: the hero headline, text and buttons arrive in a quick staggered sequence and the hero photo wipes in; the hi-vis stripes creep sideways; headings rise out of a mask, photos wipe across, and lists, service rows and ticks arrive one after another as you scroll; the orange bars in "How it works" draw across; "200 km" counts up; the big phone number rolls up digit group by group; the phone icon gives a short ring; service rows fill with a sweep on hover and call buttons get a quick shine. Pages change with a smooth transition in browsers that support it. Without JavaScript nothing is hidden, and all motion switches off for visitors who turn on reduced motion.
 
 ## Placeholders
 
